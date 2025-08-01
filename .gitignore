@@ -1,0 +1,15 @@
+# Ignore datasets and large files
+/data/
+*.h5
+*.tflite
+*.ckpt
+*.pb
+*.zip
+*.tar.gz
+*.tar
+*.npz
+*.npy
+__pycache__/
+.env
+.DS_Store
+.ipynb_checkpoints/

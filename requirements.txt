@@ -1,0 +1,11 @@
+streamlit
+click
+rich
+pillow
+pandas
+numpy
+requests
+openai
+google-generativeai
+langchain
+python-dotenv

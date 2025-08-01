@@ -1,0 +1,3 @@
+<!-- Use this file to provide workspace-specific custom instructions to Copilot. For more details, visit https://code.visualstudio.com/docs/copilot/copilot-customization#_use-a-githubcopilotinstructionsmd-file -->
+
+This project is an AI-powered farm assistant for rural and urban farmers. Prioritize robust error handling, offline support, and mobile-friendly UI. Use Streamlit for the web app, Click for CLI, and integrate agricultural, weather, and plant disease models. Support English and Hindi. Use local storage for chat and farm data. All code should be production-ready for rural internet conditions.

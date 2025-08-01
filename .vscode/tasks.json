@@ -1,0 +1,19 @@
+{
+  "version": "2.0.0",
+  "tasks": [
+    {
+      "label": "Run Streamlit App",
+      "type": "shell",
+      "command": "streamlit run app.py",
+      "group": "build",
+      "problemMatcher": []
+    },
+    {
+      "label": "Run CLI Help",
+      "type": "shell",
+      "command": "python cli.py --help",
+      "group": "test",
+      "problemMatcher": []
+    }
+  ]
+}
